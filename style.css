@@ -1,0 +1,22 @@
+@charset "utf-8";
+.product {
+    border: 1px solid #ddd;
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #ffb6c1;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #ff8fab;
+}
+/* CSS Document */
